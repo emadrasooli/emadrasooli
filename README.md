@@ -3,7 +3,7 @@
 ### Hey there, I’m Mohammad Emad Rasooli 👋
 
 💻 **Frontend Developer & Web Designer**  
-🎓 Computer Science student — 6th semester @ **Herat University**
+🎓 Computer Science student — 8th semester @ **Herat University**
 
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,react,ts,nextjs,tailwind,bootstrap,materialui,figma)
 ---
