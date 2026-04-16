@@ -1,11 +1,16 @@
 [![Linkedin-background](https://github.com/user-attachments/assets/6a05cebc-9c36-4bbe-9ebd-bce82f097d89)](https://emad-rasooli-portfolio.vercel.app/) 
 
-### Hey there, I’m Mohammad Emad Rasooli 👋
+### Mohammad Emad Rasooli
+### Junior DevOps Engineer | Frontend Developer
 
-💻 **Frontend Developer & Web Designer**  
-🎓 Computer Science student — 8th semester @ **Herat University**
+DevOps Skills
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,ts,nextjs,tailwind,bootstrap,materialui,figma)
+![My Skills](https://skillicons.dev/icons?i=linux,git,githubactions,docker,kubernetes,ansible,jenkins,grafana,prometheus)
+
+Development Skills
+
+![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,mysql,postgresql,prisma,supabase)
+
 ---
 
 - 🔭  Building beautiful, accessible web experiences with **React, Next.js, TypeScript, Tailwind CSS, Bootstrap & Material UI**  
@@ -17,8 +22,4 @@
 
 ---
 
-🤝 **Let’s create something extraordinary together!**
-
-
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/emad-rasooli/)  [![My Skills](https://skillicons.dev/icons?i=twitter)](https://x.com/M_Emad2004) [![My Skills](https://skillicons.dev/icons?i=gmail)](mailto:rasooliemad2004@gmail.com)
 
