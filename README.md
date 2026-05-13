@@ -1,24 +1,54 @@
-[![Linkedin-background](https://github.com/user-attachments/assets/6a05cebc-9c36-4bbe-9ebd-bce82f097d89)](https://emad-rasooli-portfolio.vercel.app/) 
+<a href="https://emad-rasooli-portfolio.vercel.app/">
+  <img width="4752" height="1188" alt="New-Linkedin-background(2)" src="https://github.com/user-attachments/assets/1b770b82-654d-4073-86b2-a5f21c8cb79b" />
+</a>
 
-### Hey there, I’m Mohammad Emad Rasooli 👋
+<div align="center">
 
-💻 **Frontend Developer & Web Designer**  
-🎓 Computer Science student — 8th semester @ **Herat University**
+# Mohammad Emad Rasooli
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,ts,nextjs,tailwind,bootstrap,materialui,figma)
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=4BFF00FF&center=true&vCenter=true&width=600&lines=DevOps+Engineer;Kubernetes+%7C+Docker+%7C+GitOps;Cloud-native+Infrastructure;Frontend+roots+%E2%80%94+platform+focus" />
+</a>
+
+<br/>
+
+[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/emad-rasooli/)
+[![My Skills](https://skillicons.dev/icons?i=twitter)]((https://x.com/M_Emad2004))
+
+</div>
+
 ---
 
-- 🔭  Building beautiful, accessible web experiences with **React, Next.js, TypeScript, Tailwind CSS, Bootstrap & Material UI**  
-- 🗄️  Data‑driven projects powered by **Prisma ORM**, **Firebase**, and **Supabase**  
-- 🎨  Pixel‑perfect UI and thoughtful UX are my happy place  
-- ✨  Guided by **clean code** principles and a passion for **lifelong learning**  
-- 🌱  Currently exploring server components and edge functions  
-- 📚  When I’m not coding, I’m designing, reading, or picking up a new skill just for fun
+## About
+
+DevOps engineer focused on container orchestration, CI/CD automation, and cloud-native infrastructure. Started in frontend development — which means I care about the full picture, from `kubectl apply` to the user staring at the screen.
 
 ---
 
-🤝 **Let’s create something extraordinary together!**
+## ⚙️ DevOps & Infrastructure
 
+<div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/emad-rasooli/)  [![My Skills](https://skillicons.dev/icons?i=twitter)](https://x.com/M_Emad2004) [![My Skills](https://skillicons.dev/icons?i=gmail)](mailto:rasooliemad2004@gmail.com)
+![My Skills](https://skillicons.dev/icons?i=linux,bash,nginx,git,githubactions,docker,kubernetes,ansible,jenkins,grafana,prometheus,)
+
+</div>
+
+## 🖥️ Development
+
+<div align="center">
+
+![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,mysql,postgresql,prisma,supabase)
+
+</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- **Helm** — packaging and versioning Kubernetes applications
+- **ArgoCD** — GitOps continuous delivery at scale
+- **Service Mesh** — Istio / Linkerd for observability and traffic control
+- **Zero Trust Architecture** — network policies and service-to-service security in Kubernetes
+
+---
 
